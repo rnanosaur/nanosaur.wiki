@@ -1,0 +1,7 @@
+Install QEMU
+
+```shell
+sudo apt-get install qemu binfmt-support qemu-user-static -y
+# Install the qemu packages
+docker run --rm --privileged multiarch/qemu-user-static --reset -p yes
+```
