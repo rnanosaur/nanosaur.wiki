@@ -14,6 +14,21 @@ sudo i2cdetect -y -r [BUS]
 ```
 Where **[BUS]** is the bus if you want to read.
 
+Below an example with the output of **BUS 1**
+```elm
+nvidia@nanosaur:~/nanosaur_ws/src/nanosaur_robot$ sudo i2cdetect -y -r 1
+[sudo] password for nvidia: 
+     0  1  2  3  4  5  6  7  8  9  a  b  c  d  e  f
+00:          -- -- -- -- -- -- -- -- -- -- -- -- -- 
+10: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+20: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+30: -- -- -- -- -- -- -- -- -- -- -- -- 3c -- -- -- 
+40: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+50: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+60: 60 -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+70: 70 -- -- -- -- -- -- -- 
+```
+
 # Reinstall I2C services
 
 ```
