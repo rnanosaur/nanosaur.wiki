@@ -37,6 +37,14 @@ After this command, you will be able to edit and rebuild all sourcecode inside t
 
 ## Work inside the container
 
+The nanosaur packages are in `/opt/ros_ws`. From this folder, you can work with all ros2 command features.
+
+**Hints**
+
+* Rebuild all packages: `colcon build --symlink-install`
+* Build only a selected package: `colcon build --symlink-install --packages-select [PKG_NAME]`
+* Run nanosaur: `ros2 launch nanosaur_bringup bringup.launch.py`
+
 ## Reference
 
 * https://answers.ros.org/question/358453/ros2-docker-multiple-hosts/
