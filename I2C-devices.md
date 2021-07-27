@@ -2,6 +2,13 @@ To check if all I2C devices are connected, you can run from the NVIDIA Jetson sh
 
 The main reference is on [Nanosaur exp board](https://github.com/rnanosaur/nanosaur-exp-board)
 
+All devices are:
+* **BUS 0**
+  * **0x3C** - right display
+* **BUS 1**
+  * **0x3C** - left display  
+  * **0x60** - motor driver
+
 ```
 sudo i2cdetect -y -r [BUS]
 ```
