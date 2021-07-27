@@ -33,6 +33,10 @@ Now you can run and connect to the docker container and edit the source code dir
 docker run --runtime nvidia -it --rm  --network host --device /dev/i2c-0 --device /dev/i2c-1 -v /tmp/argus_socket:/tmp/argus_socket -v $HOME/nanosaur_ws/src:/opt/ros_ws/src/ nanosaur/nanosaur:latest bash
 ```
 
+After this command, you will be able to edit and rebuild all sourcecode inside the container. If you leave the container, you can press **CTRL-D**. The Docker container will be destroyed, but all packages modifications will be on the host.
+
+## Work inside the container
+
 ## Reference
 
 * https://answers.ros.org/question/358453/ros2-docker-multiple-hosts/
