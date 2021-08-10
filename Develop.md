@@ -30,7 +30,7 @@ docker build -f Dockerfile -t nanosaur/nanosaur:latest .
 Now you can run and connect to the docker container and edit the source code directly from your host. All changes will appear inside the container.
 
 ```
-docker run --runtime nvidia -it --rm  --network host --device /dev/i2c-0 --device /dev/i2c-1 -v /tmp/argus_socket:/tmp/argus_socket -v $HOME/nanosaur_ws/src:/opt/ros_ws/src/ nanosaur/nanosaur:latest bash
+docker run --runtime nvidia -it --rm  --network host --device /dev/i2c-0 --device /dev/i2c-1 -v /tmp/argus_socket:/tmp/argus_socket -v /run/jtop.sock:/run/jtop.sock -v $HOME/nanosaur_ws/src:/opt/ros_ws/src/ nanosaur/nanosaur:latest bash
 ```
 Option explained:
 * **-it** means run in interactive mode
