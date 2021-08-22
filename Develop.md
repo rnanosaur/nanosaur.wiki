@@ -30,14 +30,14 @@ docker build -f Dockerfile -t nanosaur/nanosaur:latest .
 Now you can run and connect to the docker container and edit the source code directly from your host. All changes will appear inside the container.
 
 ```
-docker run --runtime nvidia -it --rm  --network host --device /dev/i2c-0 --device /dev/i2c-1 -v /tmp/argus_socket:/tmp/argus_socket -v /run/jtop.sock:/run/jtop.sock -v $HOME/nanosaur_ws/src:/opt/ros_ws/src/ nanosaur/nanosaur:latest bash
+docker run --runtime nvidia -it --rm  --network host --device /dev/i2c-0 --device /dev/i2c-1 --device /dev/input -v /tmp/argus_socket:/tmp/argus_socket -v /run/jtop.sock:/run/jtop.sock -v $HOME/nanosaur_ws/src:/opt/ros_ws/src/ nanosaur/nanosaur:latest bash
 ```
 Option explained:
 * **-it** means run in interactive mode
 * **--rm** will delete the container when finished
 * **--runtime nvidia** will use the NVIDIA container runtime while running the l4t-base container
 * **--network  host** To read all topics outside the container need to share the same network to the host
-* **--device** load a device in a container, such as the I2C devices
+* **--device** load a device in a container, such as the I2C devices and joystick
 * **-v** is the mounting directory
 
 After this command, you will be able to edit and rebuild all sourcecode inside the container. If you leave the container, you can press **CTRL-D**. The Docker container will be destroyed, but all packages modifications will be on the host.
