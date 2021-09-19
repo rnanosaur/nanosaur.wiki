@@ -11,3 +11,10 @@ Stream the camera_info loaded from the camera_info parameters
 
 # Parameters
 
+If you have assembly the robot without modifying the official configuration, you don't need to change these parameters.
+
+* **frame_id** [Default camera_optical_frame] TF frame name
+* **camera.device** [Default 0] camera MIPI CSI devise name
+* **camera.frameRate** [Default 15] camera frame rate
+* **camera.width** [Default 320] camera resized width output
+* **camera.height** [Default 240] camera resized height output
