@@ -2,6 +2,8 @@
 
 
 [Architecture](architecture)
+* [nanosaur_base](nanosaur_base)
+* [nanosaur_camera](nanosaur_camera)
 
 
 [Develop](develop)
