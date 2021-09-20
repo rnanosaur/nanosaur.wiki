@@ -1,15 +1,16 @@
 If your nanosaur has a different setup from the original you can edit following the steps below:
 
 There are some steps to do:
-1. Make a nanosaur.yml file and add all configuration parameters you want to change
-2. Edit the docker-compose.yml
+1. Connect to your NVIDIA Jetson (You can use an ssh connection)
+2. Make a nanosaur.yml file and add all configuration parameters you want to change
 3. Restart the nanosaur docker
 
-# 1. Make nanosaur.yml
+# 2. Make nanosaur.yml
 
 Make in your Home a nanosaur configuration file
 ```
-touch $HOME/nanosaur.yml
+cd /opt/nanosaur/param
+touch nanosaur.yml
 ```
 
 In this file, you can add all new configurations that you need, like the example below
@@ -30,14 +31,11 @@ nanosaur_camera:
       frameRate: 20.0
 ```
 
-# 2. Edit the docker-compose.yml 
+# 3. Restart nanosaur
 
-When is done open docker-compose.yml in your $HOME
-
-# 3. Restart nanosaur docker
-
-From your home restart the nanosaur docker
+Use the [`nanosaur`](script_nanosaur) command to manage your robot to stop and restart your robot with the new configuration
 
 ```
-docker-compose restart nanosaur
+nanosaur stop
+nanosaur start
 ```
