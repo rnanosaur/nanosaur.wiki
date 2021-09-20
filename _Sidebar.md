@@ -1,5 +1,6 @@
 [**Home**](home)
 
+[nanosaur script](script_nanosaur)
 
 [Architecture](architecture)
 * [nanosaur_base](nanosaur_base)
