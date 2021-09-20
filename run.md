@@ -16,16 +16,16 @@ Nanosaur is made on docker, and all scripts are running directly there.
 
 ## Start nanosaur dockers
 
-Go on your home and start all containers
+You can use the [`nanosaur`](script_nanosaur) to start the nanosaur
 ```
-cd $HOME
-docker-compose up -d
+nanosaur start
 ```
+This command is equivalent of `docker-compose -f $NANOSAUR_DOCKER/docker-compose.yml up -d`, where `NANOSAUR_DOCKER` is **/opt/nanosaur**
 
 ## Stop nanosaur dockers
 
-To stop is simple, write the command below
+You can use the [`nanosaur`](script_nanosaur) to stop the nanosaur
 ```
-cd $HOME
-docker-compose down
+nanosaur stop
 ```
+This command is equivalent of `docker-compose -f $NANOSAUR_DOCKER/docker-compose.yml down`, where `NANOSAUR_DOCKER` is **/opt/nanosaur**
