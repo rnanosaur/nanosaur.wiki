@@ -13,7 +13,9 @@ cd /opt/nanosaur/param
 touch nanosaur.yml
 ```
 
-In this file, you can add all new configurations that you need, like the example below
+In this file, you can add all new configurations that you need, like the example below.
+
+For each node, there is a set of parameters that you can configure, read the [architecture](architecture) documentation.
 ```
 nanosaur_base:
   ros__parameters:
