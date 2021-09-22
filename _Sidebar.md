@@ -1,8 +1,7 @@
 [**Home**](home)
 
-[Control](Control) nanosaur
-
-[nanosaur script](script_nanosaur)
+* [Control nanosaur](Control)
+* [nanosaur script](script_nanosaur)
 
 [Architecture](architecture)
 * :package: nanosaur_base
@@ -11,9 +10,9 @@
 * :package: nanosaur_camera
   * [nanosaur_camera](nanosaur_camera)
 
-[Develop](develop)
+:gear: [Develop](develop)
 * [Change configuration](configuration)
 * [I2C devices](i2c-devices)
-* [:whale: Build docker](Build-docker)
+* :whale: [Build docker](Build-docker)
 
 [FAQ](faq)
