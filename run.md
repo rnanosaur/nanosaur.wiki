@@ -1,14 +1,12 @@
 Follow the instructions on [nanosaur.ai install](https://nanosaur.ai/install/#install-and-run-nanosaur)
 
-# Installer
-
 The script installs on the NVIDIA Jetson
 
 * nanosaur bash command
 * jetson-stats
 * docker-compose
 * Dump docker-compose and pull all images
-* Run as a daemon the nanosaur docker-compose
+* Run all nanosaur docker
 
 # Works with Nanosaur containers
 
