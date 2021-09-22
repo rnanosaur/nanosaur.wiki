@@ -13,7 +13,7 @@
 
 [Develop](develop)
 * [Change configuration](configuration)
-* [:whale: Build docker](Build-docker)
 * [I2C devices](i2c-devices)
+* [:whale: Build docker](Build-docker)
 
 [FAQ](faq)
