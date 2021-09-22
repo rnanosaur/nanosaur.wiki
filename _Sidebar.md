@@ -14,6 +14,6 @@
 * [Change configuration](configuration)
 * [run](run)
 * [I2C devices](i2c-devices)
-* [:whale: Build Nanosaur docker](Build-Nanosaur-docker)
+* [:whale: Build docker](Build-docker)
 
 [FAQ](faq)
