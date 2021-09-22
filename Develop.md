@@ -18,11 +18,13 @@ git clone https://github.com/rnanosaur/nanosaur_robot.git
 
 Now you can run and connect to the docker container and edit the source code directly from your host. All changes will appear inside the container.
 
-_If you want to rebuild a nanosaur docker image follow this [link](Build-docker)_
-
-
+```
+nanosaur run
+```
 
 After this command, you will be able to edit and rebuild all sourcecode inside the container. If you leave the container, you can press **CTRL-D**. The Docker container will be destroyed, but all packages modifications will be on the host.
+
+_If you want to rebuild a nanosaur docker image follow this [link](Build-docker)_
 
 ## Work inside the container
 
