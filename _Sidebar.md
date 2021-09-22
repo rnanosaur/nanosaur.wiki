@@ -1,5 +1,6 @@
 [**Home**](home)
 
+[Control](Control) nanosaur
 [nanosaur script](script_nanosaur)
 
 [Architecture](architecture)
@@ -12,8 +13,7 @@
 
 [Develop](develop)
 * [Change configuration](configuration)
-* [run](run)
-* [I2C devices](i2c-devices)
 * [:whale: Build docker](Build-docker)
+* [I2C devices](i2c-devices)
 
 [FAQ](faq)
