@@ -1,10 +1,10 @@
 [**Home**](home)
 
 [Control](Control) nanosaur
+
 [nanosaur script](script_nanosaur)
 
 [Architecture](architecture)
-
 * :package: nanosaur_base
   * [nanosaur_base](nanosaur_base)
   * [joy2eyes](joy2eyes)
