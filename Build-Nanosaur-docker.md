@@ -17,16 +17,14 @@ docker build -f Dockerfile -t nanosaur/nanosaur:latest .
 
 The following steps are mandatory to build the Nanosaur container on your x86 desktop. If you are working on your Jetson Nano, you can skip these steps.
 
-## Install QEMU
-
-These commands install QEMU and set the privilege on the container
+These commands install **QEMU** and set the privilege on the container
 
 ```shell
 sudo apt-get install qemu binfmt-support qemu-user-static -y
 docker run --rm --privileged multiarch/qemu-user-static --reset -p yes
 ```
 
-After that, you can rerun the same commands you have seen for a NVIDIA Jetson, such as:
+After that, you can rerun the same commands you have seen for an NVIDIA Jetson, such as:
 
 ```
 cd $HOME/nanosaur_ws/src/nanosaur
