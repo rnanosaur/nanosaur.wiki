@@ -4,8 +4,14 @@ There are two ways to build a nanosaur image, directly from your NVIDIA Jetson o
 
 # Build on NVIDIA Jetson
 
+Clone nanosaur repository `git clone https://github.com/rnanosaur/nanosaur.git` and build the image
 
+```
+cd $HOME/nanosaur_ws/src/nanosaur
+docker build -f Dockerfile -t nanosaur/nanosaur:latest .
+```
 
+**Build nanosaur image need time!**
 
 # Build on x86 platform
 
@@ -18,4 +24,11 @@ These commands install QEMU and set the privilege on the container
 ```shell
 sudo apt-get install qemu binfmt-support qemu-user-static -y
 docker run --rm --privileged multiarch/qemu-user-static --reset -p yes
+```
+
+After that, you can rerun the same commands you have seen for a NVIDIA Jetson, such as:
+
+```
+cd $HOME/nanosaur_ws/src/nanosaur
+docker build -f Dockerfile -t nanosaur/nanosaur:latest .
 ```
