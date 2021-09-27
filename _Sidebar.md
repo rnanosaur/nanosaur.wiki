@@ -13,6 +13,6 @@
 :gear: [Develop](develop)
 * [Change configuration](configuration)
 * [I2C devices](i2c-devices)
-* :whale: [Build docker](Build-docker)
+* :whale: [build/rebuild docker](Build-docker)
 
 [FAQ](faq)
