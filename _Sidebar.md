@@ -14,5 +14,6 @@
 * [Change configuration](configuration)
 * [I2C devices](i2c-devices)
 * :whale: [build/rebuild docker](Build-docker)
+* :video_game: [Joystick](joystick)
 
 [FAQ](faq)
