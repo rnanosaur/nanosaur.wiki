@@ -1,5 +1,9 @@
 Reference number for buttons and analog joystick with ros joy topic:
 
+![F710 top](http://nanosaur.ai/assets/docs/joystick/F710-top.jpg)
+
+![F710 top](http://nanosaur.ai/assets/docs/joystick/F710-rear.jpg)
+
 ## Buttons
 
 | ID | Name      | Type   |
