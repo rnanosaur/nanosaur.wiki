@@ -1,4 +1,4 @@
-Gamepad Logitech ROS2 reference
+Reference number for buttons and analog joystick with ros joy topic:
 
 ## Buttons
 
