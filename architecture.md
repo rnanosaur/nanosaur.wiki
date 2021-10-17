@@ -15,4 +15,4 @@ Nanosaur has many nodes to drive and show the status of the robot. Below all nod
 * [nanosaur_camera](nanosaur_camera) run the camera streamer from the MIPI camera to a ros2 topic
 
 A detailed overview from all nodes nanosaur block is described in the picture below:
-![nanosaur node graph](https://nanosaur.ai/docs/tutorial/architecture/nanosaur_architecture_nodes.png)
+![nanosaur node graph](https://nanosaur.ai/assets/docs/architecture/nanosaur_architecture_nodes.png)
