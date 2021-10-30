@@ -16,7 +16,7 @@ Nanosaur is made on docker, and all scripts are running directly there.
 
 You can use the [`nanosaur`](script_nanosaur) to start the nanosaur
 ```
-nanosaur start
+nanosaur wakeup
 ```
 This command is equivalent of `docker-compose -f $NANOSAUR_DOCKER/docker-compose.yml up -d`, where `NANOSAUR_DOCKER` is **/opt/nanosaur**
 
@@ -24,6 +24,6 @@ This command is equivalent of `docker-compose -f $NANOSAUR_DOCKER/docker-compose
 
 You can use the [`nanosaur`](script_nanosaur) to stop the nanosaur
 ```
-nanosaur stop
+nanosaur down
 ```
 This command is equivalent of `docker-compose -f $NANOSAUR_DOCKER/docker-compose.yml down`, where `NANOSAUR_DOCKER` is **/opt/nanosaur**
