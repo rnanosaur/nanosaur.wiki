@@ -38,6 +38,5 @@ nanosaur_camera:
 Use the [`nanosaur`](script_nanosaur) command to manage your robot to stop and restart your robot with the new configuration
 
 ```
-nanosaur stop
-nanosaur start
+nanosaur restart
 ```
