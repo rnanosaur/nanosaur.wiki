@@ -2,7 +2,6 @@ nanosaur script is a functional script to manage the robot on your board or remo
 
 # nanosaur script on NVIDIA Jetson
 ```
-nvidia@nanosaur:~$ nanosaur 
 Robot ROS managager v1.5.1. Update workspaces and status.
 Default nanosaur folder is in /opt/nanosaur
 
