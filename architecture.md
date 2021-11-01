@@ -14,5 +14,8 @@ Nanosaur has many nodes to drive and show the status of the robot. Below all nod
 ### :package: nanosaur_camera
 * [nanosaur_camera](nanosaur_camera) run the camera streamer from the MIPI camera to a ros2 topic
 
+### :package: ros2_jetson_stats
+* [jetson_stats](https://github.com/NVIDIA-AI-IOT/ros2_jetson_stats) is the wrapper of the jetson-stats package to monitor and control your NVIDIA Jetson [Xavier NX,  Jetson AGX Xavier, Nano, TX1, or TX2].
+
 A detailed overview from all nodes nanosaur block is described in the picture below:
 ![nanosaur node graph](https://nanosaur.ai/assets/docs/architecture/nanosaur_architecture_nodes.png)
