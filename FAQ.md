@@ -8,7 +8,7 @@ sudo systemctl restart nvargus-daemon
 
 # How to change ROS distribution?
 
-Change a ROS distribution is pretty simple, you can simply use the commands in the nanosaur script
+Change a ROS distribution is pretty simple, you can simply use the commands in the [`nanosaur`](script_nanosaur) script
 
 ```
 nanosaur distro galactic
