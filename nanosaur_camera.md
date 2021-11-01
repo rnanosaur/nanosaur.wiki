@@ -18,3 +18,4 @@ If you have assembly the robot without modifying the official configuration, you
 * **camera.frameRate** [Default 15] camera frame rate
 * **camera.width** [Default 320] camera resized width output
 * **camera.height** [Default 240] camera resized height output
+* **camera.topic** [Default image_raw] camera topic name
