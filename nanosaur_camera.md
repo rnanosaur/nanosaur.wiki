@@ -19,3 +19,12 @@ If you have assembly the robot without modifying the official configuration, you
 * **camera.width** [Default 320] camera resized width output
 * **camera.height** [Default 240] camera resized height output
 * **camera.topic** [Default image_raw] camera topic name
+* **camera.flip** [Default "none"] camera flip - there are only these options:
+   * none (default)
+   * counterclockwise
+   * rotate-180
+   * clockwise
+   * horizontal
+   * vertical
+   * upper-right-diagonal
+   * upper-left-diagonal
