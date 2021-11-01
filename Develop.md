@@ -2,7 +2,7 @@ There are some steps to do before working locally on Nanosaur and editing all sc
 
 # Setup the environment on the host
 
-Install in developer mode nanosaur on your jetson
+Install in developer mode [`nanosaur`](script_nanosaur) on your jetson
 
 ```
 nanosaur install dev
