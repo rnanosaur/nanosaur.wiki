@@ -1,15 +1,11 @@
-There are some steps to do before working locally on Nanosaur and edit all scripts working with Docker.
+There are some steps to do before working locally on Nanosaur and editing all scripts working with Docker.
 
 # Setup the environment on the host
 
-Clone all repositories on your NVIDIA Jetson
+Install in developer mode nanosaur on your jetson
 
 ```
-cd $HOME
-mkdir -p nanosaur_ws/src
-cd nanosaur_ws/src
-git clone https://github.com/rnanosaur/nanosaur.git
-git clone https://github.com/rnanosaur/nanosaur_robot.git
+nanosaur install dev
 ```
 
 **REMEMBER:** you don't need to build these packages from your host
