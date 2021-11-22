@@ -11,15 +11,17 @@ sudo systemctl restart nvargus-daemon
 Change a ROS distribution is pretty simple, you can simply use the commands in the [`nanosaur`](script_nanosaur) script
 
 ```
-nanosaur distro galactic
 nanosaur down
+nanosaur distro galactic
+nanosaur update
 nanosaur wakup
 ```
 
 if you want to return to the official distribution
 
 ```
-nanosaur distro latest
 nanosaur down
+nanosaur distro latest
+nanosaur update
 nanosaur wakup
 ```
