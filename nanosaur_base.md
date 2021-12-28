@@ -21,8 +21,10 @@ nanosaur_base has a set of parameters to configure the hardware on the robot. Th
 
 If you have assembly the robot without modifying the official configuration, you don't need to change these parameters.
 
+* **display.left.enable** [Default True] enable left display
 * **display.left.address** [Default 60] left I2C display address
 * **display.left.bus** [Default 1] left I2C display bus
+* **display.right.enable** [Default True] enable right display
 * **display.right.address** [Default 60] right I2C display address
 * **display.right.bus** [Default 0] right I2C display bus
 * **rate** [Default 5] (in Hz) display refresh rate
