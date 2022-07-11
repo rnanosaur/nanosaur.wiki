@@ -8,7 +8,7 @@ sudo apt install ros2-foxy-xacro
 
 ```
 cd nanosaur_core/src/nanosaur/nanosaur_description/urdf
-xacro nanosaur.urdf.xml > nanosaur.xacro
+xacro nanosaur.urdf.xml > nanosaur.urdf
 ```
 
 
