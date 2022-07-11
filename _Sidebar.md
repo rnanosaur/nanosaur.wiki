@@ -10,6 +10,9 @@
 * :package: nanosaur_camera
   * [nanosaur_camera](nanosaur_camera)
 
+Simulation
+* Convert xacro to URDF
+
 :gear: [Develop](develop)
 * [Change configuration](configuration)
 * [I2C devices](i2c-devices)
