@@ -5,7 +5,7 @@ If you want to install a nanosaur, please follow the [installer](https://nanosau
 
 This wiki is organized following this bullet list:
 * [nanosaur script](script_nanosaur)
-* [Architecture](architecture)
+* [Architecture](https://nanosaur.ai/architecture/)
 * [Develop](develop)
 
 You can easily access wiki pages following the menu on your right screen.
