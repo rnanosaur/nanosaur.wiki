@@ -15,7 +15,7 @@ xacro nanosaur.ignition.xacro > nanosaur.ignition.urdf
 If you want to add an extra option
 
 ```
-xacro nanosaur.ignition.xacro covert_type:=realsense > nanosaur.ignition..urdf
+xacro nanosaur.ignition.xacro covert_type:=realsense > nanosaur.ignition.urdf
 ```
 
 
