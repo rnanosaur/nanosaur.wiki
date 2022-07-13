@@ -7,15 +7,15 @@ sudo apt install ros2-foxy-xacro
 # Convert
 
 ```
-cd nanosaur_core/src/nanosaur/nanosaur_description/urdf
-xacro nanosaur.urdf.xml > nanosaur.urdf
+~/nanosaur_core/src/nanosaur_simulations/nanosaur_ignition/urdf
+xacro nanosaur.ignition.xacro > nanosaur.ignition.urdf
 ```
 ## Option convertion
 
 If you want to add an extra option
 
 ```
-xacro nanosaur.urdf.xml covert_type:=realsense > nanosaur.urdf
+xacro nanosaur.ignition.xacro covert_type:=realsense > nanosaur.ignition..urdf
 ```
 
 
