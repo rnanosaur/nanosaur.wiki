@@ -1,11 +1,11 @@
-There are some steps to do before working locally on Nanosaur and editing all scripts working with Docker.
+Before working locally on Nanosaur and editing all scripts working with Docker, there are some steps.
 
 # Setup the environment on the host
 
 Install in developer mode [`nanosaur`](script_nanosaur) on your jetson
 
 ```
-nanosaur install dev
+nanosaur install developer
 ```
 
 **REMEMBER:** you don't need to build these packages from your host
