@@ -12,6 +12,7 @@ Simulation
 * [Convert xacro to URDF](xacro-to-URDF)
 
 :gear: [Develop](develop)
+* [Release new version](https://github.com/rnanosaur/nanosaur/wiki/release-new-version)
 * [Change configuration](configuration)
 * [I2C devices](i2c-devices)
 * :whale: [build/rebuild docker](Build-docker)
